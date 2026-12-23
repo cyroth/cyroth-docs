@@ -2,6 +2,8 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
+import cloudflare from '@astrojs/cloudflare';
+
 export default defineConfig({
   site: 'https://cyroth.dev',
 
@@ -36,5 +38,7 @@ export default defineConfig({
         //{ label: 'NASA', link: 'https://www.nasa.gov/' },
       ],
     }),
-    ]
+    ],
+
+  adapter: cloudflare()
 });
